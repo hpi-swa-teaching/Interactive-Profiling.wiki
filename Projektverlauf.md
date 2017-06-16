@@ -1,0 +1,1 @@
+Skizziert uns den zeitlichen Verlauf des Projektes mit Hilfe eines Zeitstrahls. Wann wurden welche User Stories umgesetzt? Was wird als nächstes entwickelt? Wie integrierte sich das Projekt ins Studium?
