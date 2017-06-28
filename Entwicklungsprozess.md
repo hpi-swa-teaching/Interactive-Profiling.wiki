@@ -17,3 +17,14 @@ Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er mit 
 
 - Practices
   - Wie haben wir die Practice verstanden? Wie umgesetzt?
+
+
+
+- Arbeitserfahrung
+  - Warum haben wir Sachen so gemacht, wie wir sie gemacht haben
+
+- Done
+  - TPB lässt sich nun auch über Docking Bar Eintrag und Keyboard Shortcuts starten, nicht nur programmatisch im Workspace
+
+- Still Todo
+  - eigenständiges Startmenü
