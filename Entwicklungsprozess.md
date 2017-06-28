@@ -8,6 +8,15 @@ Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er mit 
 
 
 
+- Workflow?
+  - Issues auf Github mit Punkte-Labels, die auf einem Project Board organisiert werden
+
+
+
+
+
+
+
 
 - Unsere 2. Practice
   - Incremental Design / Development wäre vielleicht ziemlich gut
