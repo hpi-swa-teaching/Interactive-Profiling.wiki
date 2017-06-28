@@ -5,3 +5,15 @@ Welchen Prozess habt ihr genutzt und wie wurde er angepasst? Wie gut war er mit 
 * schlechte Dokumentation von Reverse Engineering
 * wenig Team-Treffen
 * konstanter Zeitaufwand pro Woche nicht unbedingt möglich
+
+
+
+
+- Unsere 2. Practice
+  - Incremental Design / Development wäre vielleicht ziemlich gut
+  - oder Slack (wir machen genau das, was wir machen wollen? aktiv vermeiden, dass man sich überarbeitet)
+    - wie bei uns: auch Toleranz gegenüber eigenes Verschätzen: Wir überarbeiten uns nicht und nehmen die Story lieber in die nächste Woche mit
+  - (Continuous Integration nicht als 2. Practice nehmen, das macht schon eine andere Gruppe)
+
+- Practices
+  - Wie haben wir die Practice verstanden? Wie umgesetzt?
